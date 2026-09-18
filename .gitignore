@@ -13,3 +13,7 @@
 *.vrb
 *.xdv
 *.pdf
+
+# Keep the source illustration and published README example
+!/pic/dtmf.pdf
+!/docs/preview/slide.pdf
